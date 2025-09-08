@@ -36,3 +36,29 @@
     transform: rotate(360deg);
   }
 }
+
+
+.input-field {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  width: 100%;
+  max-width: 300px;
+
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+/* Optional: Hover & Focus effects */
+.input-field:focus {
+  border-color: blue;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 0, 255, 0.4);
+}
+
+.input-field:hover {
+  border-color: #666;
+}
